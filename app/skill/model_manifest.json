@@ -1,0 +1,178 @@
+{
+ "name": "dena-dlg-int8 1.0.0 for allin T (parakeet-tdt_ctc-0.6b-ja-dialogue TDT int8, sherpa-onnx 1.12.40, cp312 manylinux x86_64)",
+ "source": {
+  "model": "dena-ai/parakeet-tdt_ctc-0.6b-ja-dialogue@839ce2508439c6865394a18f0e0899eec925fe3d, TDT int8 ONNX (asr_eval tools/export_dialogue.py)",
+  "wheels": "haas-ja 1.0.0 for allin T (sherpa-onnx 1.12.40, cp312 manylinux x86_64)",
+  "vad": "vpack f1_testkit/attach/release/haas-vad-silero-1.0.0.b64.txt"
+ },
+ "files": [
+  {
+   "name": "haas-whl-sherpa-onnx-1.12.40.b64.txt",
+   "kind": "wheel",
+   "decoded_name": "sherpa_onnx-1.12.40-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "decoded_bytes": 4277829,
+   "decoded_sha256": "a9ff68d744f16ca03ccbba598644b2b743fe93df67a3eba6927c42ed76d09565",
+   "b64_bytes": 5778822,
+   "b64_sha256": "3c139b744ff3a339b5e3e646a76c2366f900fe92fb75aca971e6848848a2e127",
+   "link": null
+  },
+  {
+   "name": "haas-whl-sherpa-onnx-core-1.12.40.b64.txt",
+   "kind": "wheel",
+   "decoded_name": "sherpa_onnx_core-1.12.40-py3-none-manylinux2014_x86_64.whl",
+   "decoded_bytes": 9783988,
+   "decoded_sha256": "0ebfcdaaedd0c146518190af728bf00d068aff68f405cc192a83f163188962d9",
+   "b64_bytes": 13216969,
+   "b64_sha256": "4e32bf6c0ea552184157b39213d5cda60d08f9518f0d9581a9dd85ffa206a6e7",
+   "link": null
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part1of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part1",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "4576064f12f5aaf99c4f6e3c64c23ffcfb88b218b9de1a2deffa995c89703b94",
+   "b64_bytes": 98999978,
+   "b64_sha256": "7bd8d0df6e20d284352e8a38282a6661ca4483261aef29e1e15e99d0c69f8dc9",
+   "link": null,
+   "part": 1
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part2of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part2",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "fdc16b3d95e0c9e43c0b52ec1d557ab4b4915bf1e37e816550decdb5fcd0358b",
+   "b64_bytes": 98999978,
+   "b64_sha256": "8882d0caea8f4abdab632b5f4ee6cdb7ba3de4d93ba254a72eb8f3ba33be8782",
+   "link": null,
+   "part": 2
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part3of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part3",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "b57675ea01479fe68edaad4fbdbd560e1bd43ab8ea212f238f9998b93e0fe242",
+   "b64_bytes": 98999978,
+   "b64_sha256": "b73f64abfdea3e8c9e6be685f75289f1fb4838535b2a0b2574f5a9160992d04d",
+   "link": null,
+   "part": 3
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part4of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part4",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "72a44a34b1da4b39846410de524e2390119d1fe54b8f80d6202cdafb64d0ece6",
+   "b64_bytes": 98999978,
+   "b64_sha256": "fe99a5c940ecba951d11d672be59c13791d1d0d67dd8c772ba9695f5f95c3d1d",
+   "link": null,
+   "part": 4
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part5of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part5",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "64c82eb2b4353aa7a7e0c5d991694b7fb9a08efca1ab0192459d677dea2559f4",
+   "b64_bytes": 98999978,
+   "b64_sha256": "2f3b21c8aa05938dea30eacd83cd7b4cc35a723c6a8d96d9d8de832b960af99d",
+   "link": null,
+   "part": 5
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part6of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part6",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "759e0717e6de36cc9e2dfc8af2ab1b5efbbc8875da67d8f6774a80024843d112",
+   "b64_bytes": 98999978,
+   "b64_sha256": "ecbef75d7cff2e9bc7622f80268e3ffa560a50ee8b6dd0b50c31f26ff6eeecc2",
+   "link": null,
+   "part": 6
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part7of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part7",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "e33ed18fa23b845240dc45e214c79ffa9696dbab4b1cec9304850049326309a4",
+   "b64_bytes": 98999978,
+   "b64_sha256": "4211fb84ba71f03ccd49c1fa6bd2a65fd02bb87f8f3547f0f0365c3b6f7f69d6",
+   "link": null,
+   "part": 7
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part8of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part8",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "50a4d0cc02c97ad884c0a822ffdd751ff5e6164184ca76ec5e991514b240ad0b",
+   "b64_bytes": 98999978,
+   "b64_sha256": "46c359d6385769987e3251e071443f84f150301a50c22dc06dc865e3c9d81608",
+   "link": null,
+   "part": 8
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part9of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part9",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "61723ba7aa1be123c599c932cfa58167d071d297b11378753bb704bf10f898d8",
+   "b64_bytes": 98999978,
+   "b64_sha256": "b481e24ac006608c1d2cad686e9a4a06ac08a1e46fd4b659507263da689d6302",
+   "link": null,
+   "part": 9
+  },
+  {
+   "name": "dena-dlg-int8-1.0.0.part10of10.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part10",
+   "decoded_bytes": 4564398,
+   "decoded_sha256": "bc35d90c859e66e13573396af9674c4c4331eec2eac3ef6a4b7c257d3fec3fb6",
+   "b64_bytes": 6165942,
+   "b64_sha256": "a2d2837f16e26523307c9c76236b472a0ae849f3eb20989cd0e2fbb3e785d167",
+   "link": null,
+   "part": 10
+  },
+  {
+   "name": "haas-vad-silero-1.0.0.b64.txt",
+   "kind": "vad",
+   "decoded_name": "silero_vad.onnx",
+   "decoded_bytes": 643854,
+   "decoded_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+   "b64_bytes": 869768,
+   "b64_sha256": "c0f58683781b03b50b37bb035756456d22429a380f344a810b7e9c0ea6098e74",
+   "link": null
+  }
+ ],
+ "model": {
+  "tar_bytes": 664135680,
+  "tar_sha256": "c9006c85f1099bf35c9ca1fabe1c4cf1107c51e3dc16b31bdf56dfa9f2835ee5",
+  "weights_bytes": 664094794,
+  "files": {
+   "encoder.int8.onnx": "d18d9f261ed740287d918ecdcebd2143cc7b4add704b8271c2e6ff2dc8d67ed9",
+   "decoder.int8.onnx": "68cfa74088f217f964a06caef4e29c73ae8cc19959cda7439326a68a978a040a",
+   "joiner.int8.onnx": "457099e108d499fc955f575b45b81425a84ec283496430a341acc84d6b392438",
+   "tokens.txt": "b55a0ebb5cec923a2ee0191b84605d73705ac47e57854ab18abc80058a40b486",
+   "NOTICE.txt": "ba1cb3f8270efe468a25abe7199de0f1975c4c2c4d38aec51dfb0adeef5ecfa3"
+  },
+  "recognizer": {
+   "encoder": "encoder.int8.onnx",
+   "decoder": "decoder.int8.onnx",
+   "joiner": "joiner.int8.onnx",
+   "tokens": "tokens.txt",
+   "feature_dim": 80,
+   "model_type": "nemo_transducer"
+  }
+ },
+ "segmenter": {
+  "kind": "vad",
+  "threshold": 0.5,
+  "min_silence": 0.8,
+  "min_speech": 0.25,
+  "max_speech": 20.0,
+  "note": "Silero VAD; a piece ends at a pause of 0.8 s or more, at most 20 s (ASR evaluation 2026-11-28, row VAD 0.8 s)"
+ }
+}

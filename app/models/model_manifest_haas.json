@@ -1,0 +1,147 @@
+{
+ "name": "haas-ja 1.0.0 for allin T (sherpa-onnx 1.12.40, cp312 manylinux x86_64) / VAD 0.8 s cut (same cut as 0.5.0)",
+ "source": {
+  "rows": "vpack f1_testkit/kit/release_rows.json",
+  "model": "vpack spike_s1_kit/MANIFEST.json"
+ },
+ "files": [
+  {
+   "name": "haas-whl-sherpa-onnx-1.12.40.b64.txt",
+   "kind": "wheel",
+   "decoded_name": "sherpa_onnx-1.12.40-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "decoded_bytes": 4277829,
+   "decoded_sha256": "a9ff68d744f16ca03ccbba598644b2b743fe93df67a3eba6927c42ed76d09565",
+   "b64_bytes": 5778822,
+   "b64_sha256": "3c139b744ff3a339b5e3e646a76c2366f900fe92fb75aca971e6848848a2e127",
+   "link": null
+  },
+  {
+   "name": "haas-whl-sherpa-onnx-core-1.12.40.b64.txt",
+   "kind": "wheel",
+   "decoded_name": "sherpa_onnx_core-1.12.40-py3-none-manylinux2014_x86_64.whl",
+   "decoded_bytes": 9783988,
+   "decoded_sha256": "0ebfcdaaedd0c146518190af728bf00d068aff68f405cc192a83f163188962d9",
+   "b64_bytes": 13216969,
+   "b64_sha256": "4e32bf6c0ea552184157b39213d5cda60d08f9518f0d9581a9dd85ffa206a6e7",
+   "link": null
+  },
+  {
+   "name": "haas-model-1.0.0.part1of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part1",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "46e688cc7010f895ce6db28254efc37866645d05d18bcf29bd98b1761eeb7ea0",
+   "b64_bytes": 98999978,
+   "b64_sha256": "448fb9cbc4f801238024f651cf24dcbcab5c735cf2241abd24e232642ab3ffc6",
+   "link": null,
+   "part": 1
+  },
+  {
+   "name": "haas-model-1.0.0.part2of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part2",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "cad61ab3c92cda8df0818017665a9262af9e21f25f61c39c9035afea7c143ebe",
+   "b64_bytes": 98999978,
+   "b64_sha256": "47c2adb255ec2223916c06573d3fc38f813758b5276d016e27e0121bffa59cdb",
+   "link": null,
+   "part": 2
+  },
+  {
+   "name": "haas-model-1.0.0.part3of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part3",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "d0a6fef90010e1cfde133afb6e9b1cf7405ec872a654c4078f4c49d75b25c687",
+   "b64_bytes": 98999978,
+   "b64_sha256": "9133dd6b38c22e1843286454faa9fc0c8749d8b2fdf1771cdcaac38194fcfb0b",
+   "link": null,
+   "part": 3
+  },
+  {
+   "name": "haas-model-1.0.0.part4of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part4",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "ee40550d1a4358f8d5ef737fe27781c2f0b323b45007935fca32150dc64a132d",
+   "b64_bytes": 98999978,
+   "b64_sha256": "7dac4c9a274a932c908071116e3d9bc0e2e0d024e1ee8fcef5af6c380108bfb2",
+   "link": null,
+   "part": 4
+  },
+  {
+   "name": "haas-model-1.0.0.part5of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part5",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "af73a47725410a323873b0dc54c8d7a6d0637bf2d1d83a01c3ab6d219fa32a9e",
+   "b64_bytes": 98999978,
+   "b64_sha256": "782e97b4a6e10cda8ad5df97f3f4321f6dae47668f1851d6c190973a0e2bdc85",
+   "link": null,
+   "part": 5
+  },
+  {
+   "name": "haas-model-1.0.0.part6of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part6",
+   "decoded_bytes": 73285698,
+   "decoded_sha256": "1e1ce5b7e37d99aec5dc0ce36c90fa33be4b2b8000bd05e28d9df83d94183c67",
+   "b64_bytes": 98999978,
+   "b64_sha256": "96d55744af9616cb94e54e3ae37464810526fe8e066c47168ae773af477b0d0d",
+   "link": null,
+   "part": 6
+  },
+  {
+   "name": "haas-model-1.0.0.part7of7.b64.txt",
+   "kind": "model_part",
+   "decoded_name": "model.part7",
+   "decoded_bytes": 41166452,
+   "decoded_sha256": "dea7ea9d615137c85ed464eb19b8fd7cc176a2e90929a0a73026e456324b49c5",
+   "b64_bytes": 55610823,
+   "b64_sha256": "ba1cb83cb3dcb9a76368dbc5317ac2f962256c9de087f808ec4670c11a735e2a",
+   "link": null,
+   "part": 7
+  },
+  {
+   "name": "haas-vad-silero-1.0.0.b64.txt",
+   "kind": "vad",
+   "decoded_name": "silero_vad.onnx",
+   "decoded_bytes": 643854,
+   "decoded_sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+   "b64_bytes": 869768,
+   "b64_sha256": "c0f58683781b03b50b37bb035756456d22429a380f344a810b7e9c0ea6098e74",
+   "link": null
+  }
+ ],
+ "model": {
+  "tar_bytes": 480880640,
+  "tar_sha256": "5944ef6541bc48dedf4c50b93efc6984845577b2a9ddb9c4e5af8ab402eabe6d",
+  "weights_bytes": 480854263,
+  "files": {
+   "encoder.quantized.onnx": "aba291d61d3d594bc6fb8c7f90acbd980e7bc7bf6b7caaf3965ddc25e6f42fac",
+   "encoder.data": "30befbf6aeb75383e6551f5e58de53efdb76972ddc7d0f76070c517899873586",
+   "decoder.onnx": "2947cb5512699cbba753fe45fe221428aadaa9856597debbb7aabe19cc253622",
+   "joiner.onnx": "8a68320e750890ff9e944a794b41ae1c42c6f439ac4c273503458a6b42adc12d",
+   "tokens.txt": "ec78b13c5d9f156cf0d5fdbd6b5aec5785680f319c92630c11d5d11b14b83a84",
+   "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "NOTICE": "279784164ddd8a16f0b42aff954d34bc10485c0064a96c7a852419d95eca5cad",
+   "README.md": "dcdb35b74d815307cdecfbf19231c0324d7054a3fa7f92b3020e773991e4ac4f"
+  },
+  "recognizer": {
+   "encoder": "encoder.quantized.onnx",
+   "decoder": "decoder.onnx",
+   "joiner": "joiner.onnx",
+   "tokens": "tokens.txt",
+   "feature_dim": 128,
+   "model_type": "nemo_transducer"
+  }
+ },
+ "segmenter": {
+  "kind": "vad",
+  "threshold": 0.5,
+  "min_silence": 0.8,
+  "min_speech": 0.25,
+  "max_speech": 20.0,
+  "note": "Silero VAD; a piece ends at a pause of 0.8 s or more, at most 20 s (ASR evaluation 2026-11-28, row VAD 0.8 s)"
+ }
+}

@@ -1,0 +1,4 @@
+CopilotClient.ps1 の出所（書き換えない。差し替えるときはこの3行も更新する）
+repo: https://github.com/minimo162/PdfKoseiAssist
+commit: 9f4495ffac69d183cd1d5a8af90deec17c495116 (app/_app/src/CopilotClient.ps1)
+sha256: 5b59dd0f37dcd3301af4eff63409f8cb7b88a4cb0f118d2e8f248086f1399b5b

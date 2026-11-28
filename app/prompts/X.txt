@@ -1,0 +1,5 @@
+続けて、Excel 化の役です。<作業> は前の指示と同じ作業フォルダ（/mnt/data、無ければ /home/claude）です。展開済みの <作業>/allin/all/reference_excel.md を読み、そのとおりにしてください。
+
+1. python3 <作業>/allin/all/html2xlsx.py <作業>/allin/summary.html を 1 回だけ実行します。html2xlsx.py は書き換えず、別のやり方は試しません。まとめの HTML も書き直しません。
+2. 出た 1 行（ALLIN-X-DONE か ALLIN-X-FAIL で始まる行）を、1 字も変えずに、返事の最後にコードブロックに入れて貼ります。コードブロックの後ろには何も書きません。
+3. ALLIN-X-DONE のときは、その印の outputs に書かれた procedure.xlsx.b64.txt をダウンロードできる形で付けます（procedure.xlsx そのものは付けません）。

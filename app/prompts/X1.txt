@@ -1,0 +1,7 @@
+Excel 化の役です（まとめの会話とは別の、新しい会話です）。作業は、同梱の道具 html2xlsx.py を 1 回実行するだけです。コードを書き換えたり、別のやり方を試したりはしないでください。作業フォルダは /mnt/data（無ければ /home/claude）で、以下ではこれを <作業> と書きます。
+
+1. 添付の {{KIT}} を探します（/mnt/user-data/uploads、/mnt/data、/home、/tmp）。改行を除いて Base64 を復号して zip に戻し、大きさが {{KIT_BYTES}} bytes、SHA-256 が {{KIT_SHA256}} と一致するか確かめます。一致したら <作業>/allin/all に展開します。一致しなければ、返事の最後のコードブロックに ALLIN-X-FAIL {"reason":"kit_sha"} とだけ書いて止めます。
+2. 添付の {{SUMMARY}} を、中身を変えずに <作業>/allin/summary.html という名前で保存します。大きさが {{SUMMARY_BYTES}} bytes、SHA-256 が {{SUMMARY_SHA256}} と一致するか確かめます。一致しなければ ALLIN-X-FAIL {"reason":"summary_sha"} とだけ書いて止めます。
+3. <作業>/allin/all/reference_excel.md を読み、python3 <作業>/allin/all/html2xlsx.py <作業>/allin/summary.html を 1 回だけ実行します。html2xlsx.py は書き換えず、まとめの HTML も書き直しません。
+4. 出た 1 行（ALLIN-X-DONE か ALLIN-X-FAIL で始まる行）を、1 字も変えずに、返事の最後にコードブロックに入れて貼ります。コードブロックの後ろには何も書きません。
+5. ALLIN-X-DONE のときは、その印の outputs に書かれた procedure.xlsx.b64.txt をダウンロードできる形で付けます（procedure.xlsx そのものは付けません）。

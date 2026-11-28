@@ -1,0 +1,35 @@
+{
+  "edge_profile": "%LOCALAPPDATA%\\vpack\\edge\\copilot",
+  "cdp_port": 9455,
+  "copilot_url": "https://copilot.cloud.microsoft/chat",
+  "browser_display_mode": "offscreen",
+  "signin_wait": { "poll_sec": 5, "grace_sec": 75, "max_sec": 300 },
+  "deficit_header": "欠けの申告：次の文を、概要に、そのまま載せてください。欠けた区間の内容は推測で埋めず、要確認に回してください。",
+  "recovery": {
+    "local_retries": 3, "read_retries": 3, "page_reset_retries": 2, "edge_restart_retries": 2, "job_wait_sec": 1800,
+    "attach_retries": 2, "prompt_retype_retries": 2, "presend_turn_retries": 1, "origin_retries": 2,
+    "send_button_wait_sec": 120, "send_observe_checks": 3, "send_observe_interval_sec": 5,
+    "busy_wait_sec": 300, "busy_retries": 3, "signin_midjob_max_sec": 1800,
+    "read_fail_limit": 10, "stuck_sec_T": 1800, "stuck_sec_A": 900, "stuck_sec_S": 900, "stuck_sec_X": 600,
+    "turn_retry_T": 1, "turn_retry_A": 2, "turn_retry_S": 1, "turn_retry_X": 1, "turn_retry_job": 4
+  },
+  "segment_core_min": 12,
+  "segment_overlap_sec": 30,
+  "model": {
+    "source": "link",
+    "attach_dir": "",
+    "manifest": "skill\\model_manifest.json"
+  },
+  "continue_limit": { "T": 40, "A": 10, "S": 10, "X": 5 },
+  "turn_timeout_sec": { "T": 7200, "A": 1800, "S": 2400, "X": 900 },
+  "copilot": {
+    "max_prompt_chars": 60000,
+    "attach_wait_seconds": 60,
+    "attach_wait_seconds_per_mb": 20,
+    "attach_settle_ms": 0,
+    "copilot_model": "",
+    "poll_interval_ms": 2000,
+    "response_stall_seconds": 180,
+    "download_timeout_sec": 600
+  }
+}

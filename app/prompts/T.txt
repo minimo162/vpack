@@ -1,0 +1,9 @@
+allin の文字起こしの役です。作業は、同梱の道具 allin_t.py の命令を順に実行するだけです。コードを書き換えたり、別のやり方を試したりはしないでください。
+
+1. 添付の {{KIT}} を探します（/mnt/user-data/uploads、/mnt/data、/home、/tmp）。改行を除いて Base64 を復号して zip に戻し、大きさが {{KIT_BYTES}} bytes、SHA-256 が {{KIT_SHA256}} と一致するか確かめます。一致しなければ、同じ手順でもう 1 回だけ復号し直して確かめます（別のやり方は試しません）。それでも一致しなければ、返事の最後のコードブロックに ALLIN-T-FAIL {"reason":"kit_sha"} とだけ書いて止めます。
+2. zip を /tmp/allin/kit に展開します。
+3. {{MODEL_PARAGRAPH}}
+4. 音声は、録画を区間に分けた {{AUDIO_COUNT}} 本を添付しています：{{AUDIO_LIST}}
+5. {{SETUP_NOTE}}python3 /tmp/allin/kit/allin_t.py setup {{SETUP_DIR}} --overlap {{OVERLAP}} --expect {{EXPECT}} を実行します。
+6. sleep 25; python3 /tmp/allin/kit/allin_t.py status を 1 回のコマンドで実行し、最後の行の NEXT: に従います。待つためのループは書きません。status は 60 回まで繰り返してかまいません。
+7. NEXT が report を指したら python3 /tmp/allin/kit/allin_t.py report を実行します。出た 1 行（ALLIN-T-DONE か ALLIN-T-FAIL で始まる行）を、1 字も変えずに、返事の最後にコードブロックに入れて貼ります。コードブロックの後ろには何も書きません。ALLIN-T-DONE のときは、印に書かれたファイルをすべてダウンロードできる形で付けます。
